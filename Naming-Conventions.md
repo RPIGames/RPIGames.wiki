@@ -1,0 +1,1 @@
+In this project we use snake_case for everything except for Global Constants which use LOUD_SNAKE_CASE
