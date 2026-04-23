@@ -1,1 +1,7 @@
-In this project we use snake_case for everything except for Global Constants which use LOUD_SNAKE_CASE
+In this project we use these consistent naming conventions across the backend: 
+
+- snake_case for variables and functions names
+- LOUD_SNAKE_CASE for constants
+- PascalCase for class names
+
+These naming conventions match typical Python projects and will thus be the easiest to maintain
