@@ -8,4 +8,4 @@ on your own device](Developer-Deployment).
 Read the following in full before starting to develop:
 
 - The [naming conventions](Naming-Conventions) for the project.
-- The AI policy (TBD).
+- The [AI policy](https://github.com/RPIGames/RPIGames/wiki#rpi-games-ai-policy).
