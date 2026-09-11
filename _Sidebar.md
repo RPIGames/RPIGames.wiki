@@ -1,10 +1,4 @@
 * For Developers
-    * [Setting up Docker][set_docker]
-    * [Naming Conventions][conventions]
-
-
-
-
-
-[set_docker]:https://github.com/RPIGames/RPIGames/wiki/Setting-Up-Docker
-[conventions]:https://github.com/RPIGames/RPIGames/wiki/Naming-Conventions
+  * [Developer Deployment](./developers/Developer-Deployment.md)
+  * [Naming Conventions](./developers/Naming-Conventions.md)
+  * [Setting up Docker](./developers/Setting-Up-Docker.md)
