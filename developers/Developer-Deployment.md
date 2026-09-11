@@ -2,12 +2,12 @@
 
 This guide is exclusively for setting up for development.
 Production deployments should instead follow [the
-production deployment guide](Production-Deployment.md)
+production deployment guide](Production-Deployment)
 
 ## Running the project from scratch
 
 This guide assumes that you have [the necessary dependencies
-](Dependencies.md).
+](Dependencies).
 
 The first steps should be the same, consisting of compiling
 the typescript and setting up the frontend nginx dev server.
@@ -53,7 +53,7 @@ This is a slower way of developing, since you have to rebuild the docker
 container (mostly) from scratch every time, including the dependencies,
 anytime you change anything. It is however good for verifying reproducible
 builds. If you need help setting up docker, read
-[setting up docker](Setting-Up-Docker.md).
+[setting up docker](Setting-Up-Docker).
 
 With docker on your machine, on linux you can simply run `docker_start.sh`.
 If you want to use another OS, simply follow the steps below:
