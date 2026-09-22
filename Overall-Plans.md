@@ -1,4 +1,4 @@
-* The flow of how a game is made is that there will be a game developer that can use our GUI (Greensnake[Python] User Interface) to:
+* The flow of how a game is made is that there will be a game developer that can use the BOA (Backend Organization Application)
   * Send notifications to each player individually 
   * Create and interact with lists of players
   * Make and control who has control over/who can name the group chats 
