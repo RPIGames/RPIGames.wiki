@@ -9,6 +9,7 @@
   * Control what is on a player's map
     * Display points, players, text, and polygons
   * Users should be able to press buttons
+    * Option to have the button display a list of all current players
   * Make, control, and display timers
 * Separate tabs for map, chatrooms, buttons, scoreboards, and timers.
   * If the tabs are unused, hide them.
