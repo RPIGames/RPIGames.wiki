@@ -1,4 +1,3 @@
-* Based off of Jetlag
 * The flow of how a game is made is that there will be a game developer that can use our GUI (Greensnake[Python] User Interface) to:
   * Send notifications to each player individually 
   * Create and interact with lists of players
