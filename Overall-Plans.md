@@ -7,7 +7,7 @@
   * Event handler that sends an event ping when the location is updated 
   * Ask for a poll of last player update 
   * Control what is on a player's map
-   * Display points, players, text, and polygons
+    * Display points, players, text, and polygons
   * Users should be able to press buttons
   * Make, control, and display timers
 * Separate tabs for map, chatrooms, buttons, scoreboards, and timers.
