@@ -1,10 +1,10 @@
 * Based off of Jetlag
 * The flow of how a game is made is that there will be a game developer that can use our GUI (Greensnake[Python] User Interface) to:
-Send notifications to each player individually
-Make and control who has control over/who can name the group chats
-Control whether a user can say or only view the group chat
-Event handler that sends an event ping when the location is updated
-Ask for a poll of last player update
+Send notifications to each player individually <br>
+Make and control who has control over/who can name the group chats <br>
+Control whether a user can say or only view the group chat <br>
+Event handler that sends an event ping when the location is updated <br>
+Ask for a poll of last player update <br>
 Control what is on a player's map - 
 Users should be able to press buttons
 
