@@ -18,3 +18,8 @@
   * Location is obtained by the app all the time, but depending on the lobby can either:
     * Only be shared by the player
     * Be obtained at any time by specific teams
+* The person hosting the game/users should be able to:
+  * Make a lobby
+  * Select a game for the lobby
+  * Push buttons
+  * Send messages
