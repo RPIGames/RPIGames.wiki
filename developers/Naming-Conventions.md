@@ -8,6 +8,6 @@ These naming conventions match typical Python projects and will thus be the easi
 
 In this project we use these consistent naming conventions across the frontend:
 
-- camel_Case for variables and functions names
+- camelCase for variables and functions names
 - PascalCase for class names
 
