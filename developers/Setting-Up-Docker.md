@@ -9,7 +9,7 @@ Installing Docker depends on what operating system you are using.
 - Then, enable and start the docker daemon with the following command: `sudo systemctl enable --now docker`. 
 - Finally, build and start the custom docker container in the root directory of your `RPIGames` folder, by running: `sudo ./docker_start.sh`.
 - Once this is done, visit [`http://localhost`](http://localhost) to check that the website is online and functioning.
-- When you aren't testing the website, turn off the docker container by running: `sudo ./docker_halt.sh`.
+- When you aren't testing the website, turn off the docker container by running: `sudo ./docker_restart.sh`.
 
 ## Windows
 TODO
