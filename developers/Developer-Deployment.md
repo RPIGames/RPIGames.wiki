@@ -21,7 +21,7 @@ on Linux, but other operating systems will have to find a way to:
   where the backend server should exist.
 
 You also need to start the Fastapi backend server. This can be done through the
-`quick_backend_run.sh` script on linux, or you can just run the following command:
+`quick_backend_start.sh` script on linux, or you can just run the following command:
 
 ```uv run --directory src/backend fastapi dev```
 
@@ -55,7 +55,7 @@ anytime you change anything. It is however good for verifying reproducible
 builds. If you need help setting up docker, read
 [setting up docker](Setting-Up-Docker).
 
-With docker on your machine, on linux you can simply run `docker_start.sh`.
+With docker on your machine, on linux you can simply run `./docker/start.sh` in your root of RPIGames folder.
 If you want to use another OS, simply follow the steps below:
 
 - Build a docker image from the dockerfile at `deploy/dev/docker/Dockerfile`
