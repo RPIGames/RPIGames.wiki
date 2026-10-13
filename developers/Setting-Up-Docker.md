@@ -15,7 +15,7 @@ Installing Podman depends on what operating system you are using.
 - Using your installed package manage (`apt`, `dnf`, `pacman`, or other), install `podman`. (e.g. `sudo apt-get install podman`)
 - Finally, build and start the container with podman in the root directory of your `RPIGames` folder, by running: `./docker/start.sh`.
 - Once this is done, visit [`http://localhost`](http://localhost) to check that the website is online and functioning.
-- When you aren't testing the website, turn off the container by running: `./docker/restart.sh`.
+- When you aren't testing the website, turn off the container by running: `./docker/reset_db.sh`.
 
 ### Windows/MacOS
 - Go to the [docker desktop download page](https://podman-desktop.io/downloads), click on "show other platforms" and download the installer for your platform.
