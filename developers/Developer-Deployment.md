@@ -4,6 +4,16 @@ This guide is exclusively for setting up for development.
 Production deployments should instead follow [the
 production deployment guide](Production-Deployment)
 
+## Setting up for windows
+
+To run the project on windows, you will need the Windows Subsystem for Linux (WSL)
+for your dependencies, which can be installed with `wsl --install`.
+Once you install wsl, install the relevant dependencies `uv` and `nginx`.
+For arch wsl, use the commands `pacman -Syu uv` and `pacman -Syu nginx`.
+However, when installing the project, do not attempt to install the project files 
+or run the project from WSL, as (to my knowledge) it does not work with web hosting.
+Instead, install and run the files from your main windows system, and proceed as normal.
+
 ## Running the project from scratch
 
 This guide assumes that you have [the necessary dependencies
