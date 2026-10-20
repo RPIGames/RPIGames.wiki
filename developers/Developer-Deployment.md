@@ -10,6 +10,7 @@ To run the project on windows, you will need the Windows Subsystem for Linux (WS
 for your dependencies, which can be installed with `wsl --install`.
 Once you install wsl, install the relevant dependencies `uv` and `nginx`.
 For arch wsl, use the commands `pacman -Syu uv` and `pacman -Syu nginx`.
+(TODO: add instructions for other linux distros) 
 However, when installing the project, do not attempt to install the project files 
 or run the project from WSL, as (to my knowledge) it does not work with web hosting.
 Instead, install and run the files from your main windows system, and proceed as normal.
