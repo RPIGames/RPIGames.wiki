@@ -4,17 +4,6 @@ This guide is exclusively for setting up for development.
 Production deployments should instead follow [the
 production deployment guide](Production-Deployment)
 
-## Setting up for windows
-
-To run the project on windows, you will need the Windows Subsystem for Linux (WSL)
-for your dependencies, which can be installed with `wsl --install`.
-Once you install wsl, install the relevant dependencies `uv` and `nginx`.
-For arch wsl, use the commands `pacman -Syu uv` and `pacman -Syu nginx`.
-(TODO: add instructions for other linux distros) 
-However, when installing the project, do not attempt to install the project files 
-or run the project from WSL, as (to my knowledge) it does not work with web hosting.
-Instead, install and run the files from your main windows system, and proceed as normal.
-
 ## Running the project from scratch
 
 This guide assumes that you have [the necessary dependencies
@@ -97,4 +86,9 @@ Instructions to run the project from base windows:
 - Now just run `nginx -p . -c deploy/dev/nodocker/nginx_config_quick.conf` - this will start the frontend.
   It will prompt you about firewalls, just accept them.
 - To stop the frontend (it will hang otherwise, run `nginx -p . -c deploy/dev/nodocker/nginx_config_quick.conf -s stop` in the project directory in a new terminal
+
+## Common issues on Windows
+- If you fail to shut down the frontend properly, nginx.pid will remain in tmp. If frontend is complaining about this, delete the file in your tmp folder in your WSL subsystem.
+- database.db will sometimes fail to delete, resulting in a SQL error. To fix this, delete database.db in both the main project folder and the backend subfolder.
+- TODO: fix above issues
 
