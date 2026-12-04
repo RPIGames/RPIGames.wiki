@@ -2,6 +2,11 @@
 
 A small, continuously growing list of dependencies needed to run, build, and test the project.
 
+## To develop
+
+- ruff (backend linter/checker)
+- biome (frontend linter/checker)
+
 ## To Run
 
 - nginx
