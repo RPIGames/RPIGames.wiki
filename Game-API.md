@@ -3,13 +3,13 @@ The Game API is how people design new games to be run on RPI Games. This will be
 
 The API is broken up into to multiple parts:
 
-* **_Player_** Class: Which handles the updating of individual players like updating what chatroom that they have. Stopping and starting of Timers is also through Players  _(temp move to own class)_
+* [Player](https://github.com/RPIGames/RPIGames/wiki/Game-API#player) Class: Which handles the updating of individual players like updating what chatroom that they have. Stopping and starting of Timers is also through Players  _(temp move to own class)_
 
-* **_Button_** Class: Which handle the buttons the game should not change how button works just create button Objects
+* [Button](https://github.com/RPIGames/RPIGames/wiki/Game-API#button) Class: Which handle the buttons the game should not change how button works just create button Objects
 
-* **_Scoreboard_** Class: **TODO** Stores the data of the scoreboard and allows incrementation. 
+* [Scoreboard](https://github.com/RPIGames/RPIGames/wiki/Game-API#scoreboards) Class: **TODO** Stores the data of the scoreboard and allows incrementation. 
 
-* **_Markers_** Struct: It will store the location of the given Marker.
+* [Markers](https://github.com/RPIGames/RPIGames/wiki/Game-API#markers) Struct: It will store the location of the given Marker.
 
 * **_Game_** Class: Is broken up into four parts and when making a game will inherit from this class
 
