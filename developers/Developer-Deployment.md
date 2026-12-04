@@ -76,3 +76,25 @@ If you want to use another OS, simply follow the steps below:
 
 The helper script on linux forwards the port to port 80, so you'll have to
 go to `localhost` on your browser to test it out.
+
+## Windows
+
+Instructions to run the project from base windows:
+
+- Install git from https://git-scm.com/install/windows
+- Clone repo
+- Install uv following instructions on https://docs.astral.sh/uv/getting-started/installation/
+  - aka just run `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
+- Open a terminal, cd into the repo, and run `uv run --directory src/backend fastapi dev` to start the backend
+- Download nginx from `https://nginx.org/en/download.html`, mainline "nginx/Windows" (should be a zip file)
+  - extract nginx.exe from the zip, and place it in %userprofile%/.local/bin/
+- Install typescript...
+  - Install nginx and npm at https://nodejs.org/en/download (choose "standalone binary", the zip file)
+    - Once you download the zip file, copy npm.cmd (or .ps1), npx.cmd (or .ps1), node.exe, and the node_modules folder into %userprofile%/.local/bin/
+  - now, in the root RPIGames project, open a terminal and run `npm install typescript`
+  - run `npx tsc -p src/frontend/tsconfig.json` in the root folder to compile the typescript to make sure its installed
+- make a directory for the garbage temporary file (make sure not to commit these!) with `mkdir temp`
+- Now just run `nginx -p . -c deploy/dev/nodocker/nginx_config_quick.conf` - this will start the frontend.
+  It will prompt you about firewalls, just accept them.
+- To stop the frontend (it will hang otherwise, run `nginx -p . -c deploy/dev/nodocker/nginx_config_quick.conf -s stop` in the project directory in a new terminal
+
