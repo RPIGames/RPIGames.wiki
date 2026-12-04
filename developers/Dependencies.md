@@ -6,6 +6,7 @@ A small, continuously growing list of dependencies needed to run, build, and tes
 
 - nginx
 - python
+- typescript
 
 ### To run with the quick scripts provided (for development)
 
@@ -16,11 +17,7 @@ A small, continuously growing list of dependencies needed to run, build, and tes
 - podman
 - podman-compose
 
-## To Build
-
-- typescript
-
 ## To Test
 
 - pytest (installed via uv)
-- jq
+- jq (for inserting example data)
