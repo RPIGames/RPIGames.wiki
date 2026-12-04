@@ -20,3 +20,53 @@ The API is broken up into to multiple parts:
   * Function that should not be touched and the Game Should not Call
 
   * Functions that should not be changed but the Game should call.
+
+## Player
+
+This Class handles the updating of individual players like updating what chatroom that they have. Stopping and starting of Timers is also through Players  _(temp move to own class)_. Player is used to send into function so that info is updated correctly. The functions that it has that the game should be available to call is:
+
+* `get_name()` which returns the Name of the user of the given player
+
+* `assign_chatroom(
+        chatroom_id: UUID,
+        chatroom_name: str,
+        read_permission: bool =True,
+        send_permission: bool =True,
+    ):` assigns the player it is called on to the room given with the following permissions which default to True for both. 
+
+* `unassign_chatroom(
+        chatroom_id: UUID,
+    ):` Removes the player from the chatroom
+
+* `stop_timer(timer_id: UUID):` stops the timer that is given 
+
+* `send_notification(
+        self,
+        notification: str,
+        native: bool = False,
+    ):` send a notification to the given player
+
+
+## Button 
+This class handle the buttons the game should not change how button works just create button Objects
+
+* `Button(
+        uuid: UUID,
+        button_function: Callable[[Player, list[str]], Any],
+        button_name: str = "Unnamed Button",
+        selection_function: Callable[[Player], list[list[str]]] | None = None,
+    ):` Initialize the button. Button function is the function being called when button is pressed. Selection function is the function to get the argument types of the given function. 
+
+* `make_button_data()` makes the button into the form of the button data model.
+
+## Scoreboards
+_TODO_ 
+
+Stores the score board and makes it so the scoreboards increment correctly.
+
+## Markers
+Is the markers that are on the map that players might have to go to. 
+
+Create markers with the following code snippet `MarkerData(id=UUID,name = str,
+    latitude = float,
+    longitude = float)`
