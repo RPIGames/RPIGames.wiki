@@ -1,5 +1,6 @@
 * For Developers
   * [Developer Index](Developer-Index)
+  * [Dependencies](https://github.com/RPIGames/RPIGames/wiki/Dependencies)
   * [Developer Deployment](Developer-Deployment)
   * [Naming Conventions](Naming-Conventions)
   * [Setting up Docker](Setting-Up-Docker)
