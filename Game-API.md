@@ -70,3 +70,80 @@ Is the markers that are on the map that players might have to go to.
 Create markers with the following code snippet `MarkerData(id=UUID,name = str,
     latitude = float,
     longitude = float)`
+
+
+## Game
+
+This is what people designing a game would inherit and is broken up into 4 parts.
+* Function each Game must implement individually so that it works
+
+   * `async def start_game(config: dict[str, Any]) -> None` defines what a game does when the game starts.
+
+* Function that each Game can choose to change: These functions each game can add onto but can not change what they do at the current moment.
+ 
+   * `add_scoreboard(new_scoreboard: ScoreboardData)` adds the scoreboard must call the parent function so that the scoreboard can be added correctly
+
+   * `join_lobby(player: Player) -> None` anything that would happen when someone joins the game. 
+
+   * `leave_lobby(player: Player) -> None` anything that would happen when someone leaves the game.
+
+   * `parse_message(player_id: UUID, room_id: UUID, message: str) -> None` parse a message that the someone would send into chat
+
+* Function that should not be touched and the Game Should not Call
+
+    * `scoreboard_get_all(player_UUID: UUID) -> list[ScoreboardData]` this is called by the web sockets so is not needed to be called by the game itself
+
+* Functions that should not be changed but the Game should call.
+
+   * `assign_mass_timer(
+        players: list[Player],
+        timer_id: UUID,
+        timer_end: datetime,
+        timer_name: str = "Untitled Timer",
+        timer_end_function: Callable[[], Awaitable[Any]] | None = None,
+        disappear_on_completion: bool = True,
+    ) -> bool` assign timers to a wide amount of people _(will be replaced)_
+
+   * `remove_mass_timer(timer_id: UUID, players: list[Player]) -> bool` removes timers from a list of players and returns if successful
+
+   * `get_room(room_id: UUID) -> list[UUID]` gets the players in this chatroom.
+
+   * `create_room(room_name: str) -> UUID` creates a room and returns the room UUID.
+
+   * `remove_from_room(room_id: UUID, players: list[Player])` removes all the players given from the chatroom
+
+   * `mass_notification_send(
+        players: list[Player],
+        body: str,
+        native: bool = False,
+    )` send notifications to a wide amount of players  
+
+   * `mass_scoreboard_update(
+        players: list[Player],
+        scoreboard: list[ScoreboardData],
+    ) -> None` updates all of players scoreboards
+
+   * `mass_scoreboard_delete(
+        players: list[Player],
+        scoreboard: list[ScoreboardData],
+    ) -> None` deletes a alot of scoreboards for a hoard of players
+
+   * `mass_marker_update(
+        players: list[Player],
+        markers: list[MarkerData],
+    ) -> None` Updates the markers for all the players 
+
+   * `mass_marker_delete(
+        players: list[Player],
+        markers: list[MarkerData],
+    ) -> None` deletes the markers given from the given players
+
+   * `mass_button_update(
+        players: list[Player],
+        buttons: list[Button],
+    ) -> None` updates the buttons listed for the listed players
+
+   * `mass_button_delete(
+        players: list[Player],
+        buttons: list[Button],
+    ) -> None` delete the buttons listed for the listed players
