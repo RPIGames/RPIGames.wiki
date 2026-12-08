@@ -1,4 +1,4 @@
-### Current status
+## Current status
 - [X] Lobby list
 - [X] Lobby Creation
 - [X] Lobby Info
@@ -9,7 +9,7 @@
 - [ ] Homepage (making it actually presentable)
 - [ ] More settings in settings page
 
-### How to add dynamic frontend pages/elements
+## How to add dynamic frontend pages/elements
 **If you are adding a new page:**
 1. In src/templates folder, create a file called pageName.html. Don't add any boilerplate!
 2. Make a template element and give it an id equal to pageName. 
