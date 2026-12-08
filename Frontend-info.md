@@ -1,4 +1,4 @@
-###Current status
+### Current status
 - [X] Lobby list
 - [X] Lobby Creation
 - [X] Lobby Info
