@@ -11,7 +11,7 @@ The API is broken up into to multiple parts:
 
 * [Markers](https://github.com/RPIGames/RPIGames/wiki/Game-API#markers) Struct: It will store the location of the given Marker.
 
-* **_Game_** Class: Is broken up into four parts and when making a game will inherit from this class
+* [Game](https://github.com/RPIGames/RPIGames/wiki/Game-API#game) Class: Is broken up into four parts and when making a game will inherit from this class
 
   * Function each Game must implement individually so that it works
 
